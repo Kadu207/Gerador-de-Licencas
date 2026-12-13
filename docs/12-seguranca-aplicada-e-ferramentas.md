@@ -13,7 +13,6 @@ Definir um baseline pratico para procurar, priorizar e corrigir vulnerabilidades
 
 ### SAST (codigo-fonte)
 - Larastan/PHPStan
-- SonarQube (opcional corporativo)
 - Semgrep (opcional)
 
 ### DAST (aplicacao em execucao)
